@@ -1,0 +1,8 @@
+# requirements.txt
+streamlit
+google-generativeai
+streamlit-extras
+PyPDF2
+plotly
+gtts
+pydub
